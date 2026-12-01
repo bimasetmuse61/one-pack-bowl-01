@@ -16,7 +16,7 @@ ENTRY = (
     "1 garlic clove. EGG: 1 egg, soft-boiled 6 min, halved. TOPPINGS: "
     "1 tsp sesame seeds, 1 tsp fried shallots, 1 lime wedge.\n"
     "\n"
-    "Boil the water on high; add noodles, cook 2 min, stirring. Medium: "
+    "Boil the water on high; add noodles, cook 2 min, stirring often. Medium: "
     "add sachet, garlic, chicken; simmer 3 min. Stir in spinach and "
     "carrot 30 sec. Off heat, stir in miso, oil, vinegar, soy, chilli "
     "crisp. Bowl up; top with egg, spring onion, sesame, shallots, lime.\n"
@@ -26,8 +26,9 @@ ENTRY = (
     "frozen peas.\n"
     "\n"
     "TIPS: 1) Cook noodles in the serving water: starch thickens the "
-    "broth. 2) Miso and vinegar go in off heat, to stay bright. "
-    "3) Pre-warm a wide bowl; eat within 5 minutes, before noodles go soggy."
+    "broth. 2) Miso and vinegar go in off heat, so they stay bright and "
+    "punchy. 3) Pre-warm a wide bowl; eat within 5 minutes, before "
+    "noodles go soggy."
 )
 
 
